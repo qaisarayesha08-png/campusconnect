@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#193A32"/>
+      <stop offset="55%" stop-color="#275342"/>
+      <stop offset="100%" stop-color="#376B55"/>
+    </linearGradient>
+    <linearGradient id="sunGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#BD8052" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#BD8052" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#skyGrad)"/>
+  <circle cx="960" cy="140" r="190" fill="url(#sunGlow)"/>
+  <circle cx="220" cy="95" r="120" fill="#F5F0E6" opacity="0.08"/>
+  <!-- Left Academic Building -->
+  <rect x="80" y="305" width="195" height="225" rx="6" fill="#142E28"/>
+  <rect x="105" y="335" width="32" height="44" rx="3" fill="#BD8052" opacity="0.72"/>
+  <rect x="155" y="335" width="32" height="44" rx="3" fill="#F5F0E6" opacity="0.38"/>
+  <rect x="205" y="335" width="32" height="44" rx="3" fill="#BD8052" opacity="0.72"/>
+  <rect x="105" y="400" width="32" height="44" rx="3" fill="#F5F0E6" opacity="0.3"/>
+  <rect x="155" y="400" width="32" height="44" rx="3" fill="#BD8052" opacity="0.82"/>
+  <rect x="205" y="400" width="32" height="44" rx="3" fill="#F5F0E6" opacity="0.38"/>
+  <!-- Main Heritage University Hall -->
+  <polygon points="395,220 600,148 805,220" fill="#22483C"/>
+  <rect x="420" y="220" width="360" height="310" rx="6" fill="#1D4036"/>
+  <rect x="460" y="260" width="44" height="270" fill="#2A5848"/>
+  <rect x="535" y="260" width="44" height="270" fill="#2A5848"/>
+  <rect x="620" y="260" width="44" height="270" fill="#2A5848"/>
+  <rect x="695" y="260" width="44" height="270" fill="#2A5848"/>
+  <circle cx="600" cy="193" r="18" fill="#BD8052" opacity="0.92"/>
+  <!-- Right Innovation Wing -->
+  <rect x="850" y="270" width="270" height="260" rx="8" fill="#142E28"/>
+  <rect x="880" y="305" width="210" height="26" rx="4" fill="#376B55" opacity="0.75"/>
+  <rect x="880" y="350" width="210" height="26" rx="4" fill="#F5F0E6" opacity="0.25"/>
+  <rect x="880" y="395" width="210" height="26" rx="4" fill="#BD8052" opacity="0.6"/>
+  <!-- Campus Lawn -->
+  <path d="M0 510 Q400 475 800 510 T1200 495 L1200 600 L0 600 Z" fill="#122B24"/>
+  <path d="M0 542 Q360 515 760 545 T1200 530 L1200 600 L0 600 Z" fill="#BD8052" opacity="0.22"/>
+</svg>

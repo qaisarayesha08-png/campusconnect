@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="sportsSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#193A32"/>
+      <stop offset="65%" stop-color="#376B55"/>
+      <stop offset="100%" stop-color="#F5F0E6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sportsSky)"/>
+  <!-- Stadium Floodlights -->
+  <rect x="90" y="60" width="10" height="220" fill="#132D27"/>
+  <rect x="68" y="45" width="54" height="26" rx="5" fill="#F5F0E6"/>
+  <rect x="700" y="60" width="10" height="220" fill="#132D27"/>
+  <rect x="678" y="45" width="54" height="26" rx="5" fill="#F5F0E6"/>
+  <!-- Stadium Arch -->
+  <path d="M80 290 Q400 170 720 290" fill="none" stroke="#F5F0E6" stroke-width="8" opacity="0.55"/>
+  <!-- Sports Field & Track -->
+  <rect x="0" y="290" width="800" height="210" fill="#142E28"/>
+  <ellipse cx="400" cy="400" rx="340" ry="90" fill="#BD8052" stroke="#F5F0E6" stroke-width="4"/>
+  <ellipse cx="400" cy="400" rx="285" ry="66" fill="#2A5848" stroke="#F5F0E6" stroke-width="2" stroke-dasharray="10 8"/>
+  <!-- Center Trophy Emblem -->
+  <g transform="translate(362, 130)">
+    <path d="M16 14 h44 v24 a22 22 0 0 1 -44 0 z" fill="#BD8052"/>
+    <path d="M16 20 h-10 a8 8 0 0 0 0 16 h10" fill="none" stroke="#F5F0E6" stroke-width="4"/>
+    <path d="M60 20 h10 a8 8 0 0 1 0 16 h-10" fill="none" stroke="#F5F0E6" stroke-width="4"/>
+    <rect x="34" y="58" width="8" height="22" fill="#F5F0E6"/>
+    <rect x="20" y="80" width="36" height="10" rx="4" fill="#F5F0E6"/>
+  </g>
+</svg>

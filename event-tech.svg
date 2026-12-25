@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="techBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#193A32"/>
+      <stop offset="100%" stop-color="#376B55"/>
+    </linearGradient>
+    <linearGradient id="screenGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#BD8052"/>
+      <stop offset="100%" stop-color="#F5F0E6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#techBg)"/>
+  <!-- Subtle Tech Grid -->
+  <g stroke="#F5F0E6" stroke-opacity="0.08" stroke-width="1">
+    <line x1="0" y1="100" x2="800" y2="100"/>
+    <line x1="0" y1="200" x2="800" y2="200"/>
+    <line x1="0" y1="300" x2="800" y2="300"/>
+    <line x1="200" y1="0" x2="200" y2="500"/>
+    <line x1="400" y1="0" x2="400" y2="500"/>
+    <line x1="600" y1="0" x2="600" y2="500"/>
+  </g>
+  <!-- Auditorium Stage Screen -->
+  <rect x="130" y="65" width="540" height="240" rx="14" fill="#132D27" stroke="#BD8052" stroke-width="3"/>
+  <rect x="155" y="90" width="490" height="190" rx="8" fill="url(#screenGlow)" opacity="0.16"/>
+  <!-- AI Network Nodes -->
+  <g stroke="#F5F0E6" stroke-width="2.5" opacity="0.82">
+    <line x1="260" y1="185" x2="360" y2="135"/>
+    <line x1="260" y1="185" x2="360" y2="235"/>
+    <line x1="360" y1="135" x2="460" y2="185"/>
+    <line x1="360" y1="235" x2="460" y2="185"/>
+    <line x1="460" y1="185" x2="555" y2="155"/>
+    <line x1="460" y1="185" x2="555" y2="215"/>
+  </g>
+  <g fill="#F5F0E6">
+    <circle cx="260" cy="185" r="12"/>
+    <circle cx="360" cy="135" r="10"/>
+    <circle cx="360" cy="235" r="10"/>
+    <circle cx="460" cy="185" r="14" fill="#BD8052"/>
+    <circle cx="555" cy="155" r="9"/>
+    <circle cx="555" cy="215" r="9"/>
+  </g>
+  <!-- Podium & Audience Silhouettes -->
+  <rect x="360" y="320" width="80" height="55" rx="6" fill="#255242"/>
+  <circle cx="400" cy="300" r="14" fill="#F5F0E6" opacity="0.88"/>
+  <g fill="#122B24" opacity="0.9">
+    <circle cx="150" cy="430" r="22"/><rect x="122" y="452" width="56" height="48" rx="14"/>
+    <circle cx="250" cy="420" r="22"/><rect x="222" y="442" width="56" height="58" rx="14"/>
+    <circle cx="350" cy="432" r="22"/><rect x="322" y="454" width="56" height="46" rx="14"/>
+    <circle cx="450" cy="432" r="22"/><rect x="422" y="454" width="56" height="46" rx="14"/>
+    <circle cx="550" cy="420" r="22"/><rect x="522" y="442" width="56" height="58" rx="14"/>
+    <circle cx="650" cy="430" r="22"/><rect x="622" y="452" width="56" height="48" rx="14"/>
+  </g>
+</svg>
