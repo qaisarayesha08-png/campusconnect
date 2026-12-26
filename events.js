@@ -14,7 +14,7 @@ const CAMPUS_EVENTS = [
     time: '10:00 AM',
     venue: 'Main Auditorium',
     availableSeats: '85 / 150 seats (Sample Data)',
-    image: 'assets/images/event-tech.svg',
+    image: 'event-tech.svg',
     shortDescription:
       'Explore the latest technology trends, innovation, artificial intelligence, and future opportunities.',
     fullDescription:
@@ -34,7 +34,7 @@ const CAMPUS_EVENTS = [
     time: '09:00 AM',
     venue: 'Sports Complex',
     availableSeats: '140 / 250 seats (Sample Data)',
-    image: 'assets/images/event-sports.svg',
+    image: 'event-sports.svg',
     shortDescription:
       'Participate in exciting sports competitions and celebrate teamwork and university spirit.',
     fullDescription:
@@ -54,7 +54,7 @@ const CAMPUS_EVENTS = [
     time: '11:00 AM',
     venue: 'Arts Block',
     availableSeats: '60 / 100 seats (Sample Data)',
-    image: 'assets/images/event-arts.jpg',
+    image: 'event-arts.jpg',
     shortDescription:
       'Explore creativity through paintings, photography, crafts, and artistic performances.',
     fullDescription:
@@ -74,7 +74,7 @@ const CAMPUS_EVENTS = [
     time: '02:00 PM',
     venue: 'Business Center',
     availableSeats: '42 / 80 seats (Sample Data)',
-    image: 'assets/images/event-startup.jpg',
+    image: 'event-startup.jpg',
     shortDescription:
       'Learn about entrepreneurship, startup ideas, business planning, and innovation.',
     fullDescription:
