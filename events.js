@@ -13,7 +13,7 @@ const CAMPUS_EVENTS = [
     date: 'December 28, 2026',
     time: '10:00 AM',
     venue: 'Main Auditorium',
-    availableSeats: '85 / 150 seats (Sample Data)',
+    availableSeats: '85 / 150 seats',
     image: 'event-tech.svg',
     shortDescription:
       'Explore the latest technology trends, innovation, artificial intelligence, and future opportunities.',
@@ -33,7 +33,7 @@ const CAMPUS_EVENTS = [
     date: 'December 30, 2026',
     time: '09:00 AM',
     venue: 'Sports Complex',
-    availableSeats: '140 / 250 seats (Sample Data)',
+    availableSeats: '140 / 250 seats ',
     image: 'event-sports.svg',
     shortDescription:
       'Participate in exciting sports competitions and celebrate teamwork and university spirit.',
@@ -53,7 +53,7 @@ const CAMPUS_EVENTS = [
     date: 'January 5, 2027',
     time: '11:00 AM',
     venue: 'Arts Block',
-    availableSeats: '60 / 100 seats (Sample Data)',
+    availableSeats: '60 / 100 seats',
     image: 'event-arts.jpg',
     shortDescription:
       'Explore creativity through paintings, photography, crafts, and artistic performances.',
@@ -73,7 +73,7 @@ const CAMPUS_EVENTS = [
     date: 'January 8, 2027',
     time: '02:00 PM',
     venue: 'Business Center',
-    availableSeats: '42 / 80 seats (Sample Data)',
+    availableSeats: '42 / 80 seats',
     image: 'event-startup.jpg',
     shortDescription:
       'Learn about entrepreneurship, startup ideas, business planning, and innovation.',
