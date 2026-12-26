@@ -342,7 +342,7 @@ textarea {
       rgba(25, 58, 50, 0.80) 55%,
       rgba(55, 107, 85, 0.68) 100%
     ),
-    url('../assets/images/hero-campus.svg');
+    url('hero-campus.svg');
   background-size: cover;
   background-position: center;
   padding: 84px 0;
